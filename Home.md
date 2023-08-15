@@ -1,22 +1,30 @@
 # VillagersPlus - a villager extension 
 
-## Outline
-1. Introduction
-2. Datapack Support
-   1. Introduction
-   2. Replacing the default trades for VillagerPlus villagers
-   3. Replacing the default trades for Minecraft villagers
-   4. Adding trades to villagers
-
-
 ## Introduction
 This mod adds new villager types, trades and unique and useful workstations.
 
-Currently added:
+Currently added profession:
 - Horticulturist
 - Oceanographer
 - Alchemist
 - Occultist
+
+Currently added workstations:
+- Flower Tub (Horticulturist): Holds up to 4 small plants or 1 tall plant, including flowers, corals, grass ...
+- Aquarium (Oceanographer): Holds up to 4 seaplants and 1 bucketable entity
+- Alchemist Table: Converts one potion to three random potions. It has a 2 in 3 chance to explode (configurable).
+- Enchanted Basin: Stores experience. Right-click to take experience, shift right-click to store experience.
+
+
+## Configuration
+VillagersPlus allows to configure:
+
+* How many trades a villager can offer 
+* How many trades the wandering trader can offer
+* Chance of generating VP-houses in villages
+* Amount of experience stored in the Enchanted Basin
+* Chance of explosion from the Alchemist Table
+
 
 ## Datapack Support
 ### Introduction
