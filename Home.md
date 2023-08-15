@@ -38,6 +38,10 @@ You can change the currency from emeralds to whatever item you like, for example
 
 Further VillagersPlus is able to handle **multiple** datapacks modifying the same villager by merging its trades.
 
+### Available datapacks
+- Supplementaries datapack for compatability
+- Promenade datapack for compatability
+
 ### Replacing the default trades for VillagerPlus villagers
 Create a datapack with this directory structure:
 
